@@ -1,0 +1,112 @@
+{
+  "maxDepth": 1,
+  "meanDepth": 0.625,
+  "assignments": 6,
+  "branches": 35,
+  "conditions": 7,
+  "ABC": 36.194,
+  "meanOverridedMethods": 0.750,
+  "meanFields": 0.875,
+  "classes": [
+    {
+      "className": "YImpl",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "P1",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "P2",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "P3",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "P4",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "Abstract",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "X",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "Y",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "AKt",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 6,
+      "branches": 20,
+      "conditions": 7,
+      "ABC": 22.023
+    },
+    {
+      "className": "Point",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    }
+  ]
+}
