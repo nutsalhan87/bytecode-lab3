@@ -274,12 +274,6 @@ public class Example {
                 var jarName = jar.getName(); 
                 if (jarName.endsWith(".class") && !jarName.endsWith("module-info.class") && !jarName.endsWith("package-info.class")) {
                     var classModel = classFile.parse(sampleJar.getInputStream(jar).readAllBytes());
-                    var classErrors = classFile.verify(classModel);
-                    if (!classErrors.isEmpty()) {
-                        System.err.println("Errors with " + jarName + ":");
-                        classErrors.forEach(System.err::println);
-                        continue;
-                    }
                     collector.add(classModel);
                 }
             }
