@@ -1,0 +1,46 @@
+Depth: max=1, mean=0.625
+Assignments=6, branches=35, conditions=7
+   ABC=36.194
+Mean overrided methods = 0.750
+Mean fields = 0.875
+
+YImpl
+   Depth = 0, overrided methods = 1, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+P1
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+P2
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+P3
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+P4
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+Abstract
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+X
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+Y
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+AKt
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=6, branches=20, conditions=7
+   ABC=22.023
+Point
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000

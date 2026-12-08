@@ -1,0 +1,3312 @@
+{
+  "maxDepth": 4,
+  "meanDepth": 0.527,
+  "assignments": 1655,
+  "branches": 7437,
+  "conditions": 1049,
+  "ABC": 7690.799,
+  "meanOverridedMethods": 1.225,
+  "meanFields": 3.127,
+  "classes": [
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient",
+      "depth": 1,
+      "overridedMethods": 5,
+      "fields": 15,
+      "assignments": 16,
+      "branches": 114,
+      "conditions": 21,
+      "ABC": 117.017
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 10,
+      "branches": 21,
+      "conditions": 1,
+      "ABC": 23.281
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/AbstractMessage",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 27,
+      "assignments": 16,
+      "branches": 38,
+      "conditions": 7,
+      "ABC": 41.821
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/WhereRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor",
+      "depth": 2,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 23,
+      "branches": 48,
+      "conditions": 12,
+      "ABC": 54.562
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLInsertRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/test/DataSourceBasicTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 4,
+      "branches": 13,
+      "conditions": 0,
+      "ABC": 13.601
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/ResultCode",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 4,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 14.697
+    },
+    {
+      "className": "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 15,
+      "conditions": 0,
+      "ABC": 15.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLDeleteRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 10,
+      "branches": 36,
+      "conditions": 4,
+      "ABC": 37.577
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse",
+      "depth": 3,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 10,
+      "conditions": 1,
+      "ABC": 10.100
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 0,
+      "branches": 6,
+      "conditions": 0,
+      "ABC": 6.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/RegisterRMResponse",
+      "depth": 3,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor",
+      "depth": 1,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 9,
+      "branches": 35,
+      "conditions": 5,
+      "ABC": 36.483
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLSelectRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/ContextCoreLoader",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/common/thread/NamedThreadFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 3,
+      "branches": 18,
+      "conditions": 2,
+      "ABC": 18.358
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/KeyType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 10,
+      "conditions": 1,
+      "ABC": 10.050
+    },
+    {
+      "className": "com/alibaba/fescar/config/ConfigFuture",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 9,
+      "assignments": 2,
+      "branches": 29,
+      "conditions": 6,
+      "ABC": 29.682
+    },
+    {
+      "className": "com/alibaba/fescar/common/exception/ShouldNeverHappenException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/SessionManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ServerMessageListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/exception/TransactionException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/APITest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 2,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.385
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyPoolKey",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/HeartbeatMessage",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 1,
+      "ABC": 3.162
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 9,
+      "assignments": 16,
+      "branches": 96,
+      "conditions": 14,
+      "ABC": 98.326
+    },
+    {
+      "className": "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ClientMessageSender",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/test/common/ApplicationKeeper",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 3,
+      "branches": 12,
+      "conditions": 0,
+      "ABC": 12.369
+    },
+    {
+      "className": "com/alibaba/fescar/test/client/AppTest$MyBusinessException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MessageCodec",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse",
+      "depth": 2,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 10,
+      "conditions": 1,
+      "ABC": 10.100
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/TmRpcClient",
+      "depth": 2,
+      "overridedMethods": 12,
+      "fields": 16,
+      "assignments": 40,
+      "branches": 219,
+      "conditions": 37,
+      "ABC": 225.677
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RpcServerHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 1,
+      "branches": 30,
+      "conditions": 4,
+      "ABC": 30.282
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyClientConfig",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 28,
+      "assignments": 0,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 14.142
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 15,
+      "assignments": 29,
+      "branches": 212,
+      "conditions": 25,
+      "ABC": 215.430
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 18,
+      "assignments": 0,
+      "branches": 50,
+      "conditions": 0,
+      "ABC": 50.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer",
+      "depth": 1,
+      "overridedMethods": 7,
+      "fields": 1,
+      "assignments": 23,
+      "branches": 66,
+      "conditions": 9,
+      "ABC": 70.470
+    },
+    {
+      "className": "com/alibaba/fescar/config/FileConfiguration",
+      "depth": 0,
+      "overridedMethods": 21,
+      "fields": 6,
+      "assignments": 7,
+      "branches": 49,
+      "conditions": 0,
+      "ABC": 49.497
+    },
+    {
+      "className": "com/alibaba/fescar/test/client/AppTest$1",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 6,
+      "conditions": 0,
+      "ABC": 6.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/GlobalTransactionRole",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/StatementProxy",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 9,
+      "conditions": 0,
+      "ABC": 9.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 2,
+      "assignments": 4,
+      "branches": 19,
+      "conditions": 0,
+      "ABC": 19.416
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer",
+      "depth": 1,
+      "overridedMethods": 5,
+      "fields": 1,
+      "assignments": 18,
+      "branches": 29,
+      "conditions": 4,
+      "ABC": 34.366
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RpcClientHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 3,
+      "branches": 26,
+      "conditions": 0,
+      "ABC": 26.173
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/Core",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 8,
+      "conditions": 1,
+      "ABC": 8.124
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/SessionStorable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/Null",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/ResourceManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 1,
+      "branches": 5,
+      "conditions": 1,
+      "ABC": 5.196
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser",
+      "depth": 0,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 10,
+      "branches": 41,
+      "conditions": 0,
+      "ABC": 42.202
+    },
+    {
+      "className": "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 2,
+      "branches": 19,
+      "conditions": 8,
+      "ABC": 20.712
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/RpcMessage",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 6,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/DefaultSessionManager$1",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/RemotingServer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/ChannelEventListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/LockRetryController",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 1,
+      "branches": 7,
+      "conditions": 1,
+      "ABC": 7.141
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AsyncWorker",
+      "depth": 0,
+      "overridedMethods": 2,
+      "fields": 4,
+      "assignments": 19,
+      "branches": 69,
+      "conditions": 9,
+      "ABC": 72.132
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 9,
+      "branches": 66,
+      "conditions": 0,
+      "ABC": 66.611
+    },
+    {
+      "className": "com/alibaba/fescar/core/service/ServiceManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/PlainExecutor",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/Row",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 3,
+      "branches": 11,
+      "conditions": 3,
+      "ABC": 11.790
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse",
+      "depth": 3,
+      "overridedMethods": 3,
+      "fields": 3,
+      "assignments": 6,
+      "branches": 19,
+      "conditions": 6,
+      "ABC": 20.809
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCore",
+      "depth": 0,
+      "overridedMethods": 10,
+      "fields": 3,
+      "assignments": 25,
+      "branches": 236,
+      "conditions": 30,
+      "ABC": 239.209
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/common/exception/FrameworkException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 17,
+      "conditions": 2,
+      "ABC": 17.117
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyServerConfig",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 19,
+      "assignments": 0,
+      "branches": 10,
+      "conditions": 3,
+      "ABC": 10.440
+    },
+    {
+      "className": "com/alibaba/fescar/config/ConfigFuture$ConfigOperation",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 42,
+      "branches": 164,
+      "conditions": 0,
+      "ABC": 169.293
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy",
+      "depth": 3,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 2,
+      "branches": 13,
+      "conditions": 1,
+      "ABC": 13.191
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 20,
+      "branches": 103,
+      "conditions": 16,
+      "ABC": 106.137
+    },
+    {
+      "className": "com/alibaba/fescar/common/XID",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 2,
+      "branches": 13,
+      "conditions": 2,
+      "ABC": 13.304
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 26,
+      "branches": 59,
+      "conditions": 18,
+      "ABC": 66.940
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/common/exception/FrameworkErrorCode",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 21,
+      "assignments": 0,
+      "branches": 21,
+      "conditions": 0,
+      "ABC": 21.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/StatementCallback",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RmRpcClient",
+      "depth": 2,
+      "overridedMethods": 12,
+      "fields": 16,
+      "assignments": 61,
+      "branches": 283,
+      "conditions": 49,
+      "ABC": 293.617
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 8,
+      "conditions": 0,
+      "ABC": 8.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse",
+      "depth": 3,
+      "overridedMethods": 2,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/InsertExecutor",
+      "depth": 2,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 32,
+      "branches": 73,
+      "conditions": 18,
+      "ABC": 81.713
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLParsingException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.071
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 12,
+      "branches": 39,
+      "conditions": 1,
+      "ABC": 40.817
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.071
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RegisterMsgListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/RootContext",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 21,
+      "conditions": 4,
+      "ABC": 21.401
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/UncompatibleVersionException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 5,
+      "branches": 28,
+      "conditions": 4,
+      "ABC": 28.723
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 1,
+      "branches": 10,
+      "conditions": 2,
+      "ABC": 10.247
+    },
+    {
+      "className": "com/alibaba/fescar/common/loader/LoadLevel",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 8,
+      "assignments": 7,
+      "branches": 9,
+      "conditions": 1,
+      "ABC": 11.446
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/FileBasedSessionManager",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 6,
+      "conditions": 0,
+      "ABC": 6.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse",
+      "depth": 2,
+      "overridedMethods": 2,
+      "fields": 3,
+      "assignments": 4,
+      "branches": 12,
+      "conditions": 7,
+      "ABC": 14.457
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse",
+      "depth": 4,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 2,
+      "assignments": 4,
+      "branches": 19,
+      "conditions": 0,
+      "ABC": 19.416
+    },
+    {
+      "className": "com/alibaba/fescar/test/common/ApplicationKeeper$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 2,
+      "branches": 19,
+      "conditions": 0,
+      "ABC": 19.105
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1",
+      "depth": 1,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 15,
+      "conditions": 0,
+      "ABC": 15.033
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler",
+      "depth": 1,
+      "overridedMethods": 7,
+      "fields": 0,
+      "assignments": 7,
+      "branches": 22,
+      "conditions": 0,
+      "ABC": 23.087
+    },
+    {
+      "className": "com/alibaba/fescar/tm/DefaultTransactionManager",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 0,
+      "assignments": 12,
+      "branches": 26,
+      "conditions": 0,
+      "ABC": 28.636
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/CoreFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RmMessageListener",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 2,
+      "assignments": 6,
+      "branches": 27,
+      "conditions": 4,
+      "ABC": 27.946
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLUpdateRecognizer",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM",
+      "depth": 2,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest",
+      "depth": 3,
+      "overridedMethods": 4,
+      "fields": 5,
+      "assignments": 8,
+      "branches": 28,
+      "conditions": 8,
+      "ABC": 30.199
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ChannelManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 73,
+      "branches": 241,
+      "conditions": 54,
+      "ABC": 257.538
+    },
+    {
+      "className": "com/alibaba/fescar/core/message/CodecTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 6,
+      "branches": 12,
+      "conditions": 0,
+      "ABC": 13.416
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/ContextCore",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AsyncWorker$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 9,
+      "conditions": 0,
+      "ABC": 9.055
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AbstractStatementProxy",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 39,
+      "conditions": 1,
+      "ABC": 39.013
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RpcEventLoopGroup",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/service/ConfigurationKeys",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 9,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/exception/AbstractExceptionHander$Callback",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MergeResultMessage",
+      "depth": 1,
+      "overridedMethods": 3,
+      "fields": 3,
+      "assignments": 21,
+      "branches": 34,
+      "conditions": 7,
+      "ABC": 40.571
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer",
+      "depth": 1,
+      "overridedMethods": 5,
+      "fields": 1,
+      "assignments": 16,
+      "branches": 53,
+      "conditions": 6,
+      "ABC": 55.687
+    },
+    {
+      "className": "com/alibaba/fescar/rm/RMClientAT",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 2,
+      "branches": 11,
+      "conditions": 0,
+      "ABC": 11.180
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 4,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 6.403
+    },
+    {
+      "className": "com/alibaba/fescar/rm/RMHandlerAT",
+      "depth": 2,
+      "overridedMethods": 2,
+      "fields": 2,
+      "assignments": 10,
+      "branches": 45,
+      "conditions": 0,
+      "ABC": 46.098
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/AbstractSessionManager",
+      "depth": 0,
+      "overridedMethods": 16,
+      "fields": 4,
+      "assignments": 3,
+      "branches": 95,
+      "conditions": 9,
+      "ABC": 95.473
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoLogManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 28,
+      "branches": 91,
+      "conditions": 14,
+      "ABC": 96.234
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/TransactionWriteStore",
+      "depth": 0,
+      "overridedMethods": 2,
+      "fields": 2,
+      "assignments": 12,
+      "branches": 17,
+      "conditions": 1,
+      "ABC": 20.833
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/TransactionalExecutor$Code",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest",
+      "depth": 3,
+      "overridedMethods": 2,
+      "fields": 2,
+      "assignments": 5,
+      "branches": 15,
+      "conditions": 3,
+      "ABC": 16.093
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/ConnectionProxy",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 20,
+      "branches": 94,
+      "conditions": 16,
+      "ABC": 97.427
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/Version",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 8,
+      "conditions": 0,
+      "ABC": 8.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest",
+      "depth": 1,
+      "overridedMethods": 2,
+      "fields": 6,
+      "assignments": 15,
+      "branches": 59,
+      "conditions": 14,
+      "ABC": 62.466
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/DataSourceProxy",
+      "depth": 1,
+      "overridedMethods": 2,
+      "fields": 2,
+      "assignments": 2,
+      "branches": 17,
+      "conditions": 1,
+      "ABC": 17.146
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/RegisterTMResponse",
+      "depth": 3,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 9,
+      "assignments": 34,
+      "branches": 132,
+      "conditions": 32,
+      "ABC": 140.014
+    },
+    {
+      "className": "com/alibaba/fescar/common/exception/NotSupportYetException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/TransactionWriteFuture",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 9,
+      "assignments": 1,
+      "branches": 27,
+      "conditions": 5,
+      "ABC": 27.477
+    },
+    {
+      "className": "com/alibaba/fescar/common/loader/EnhancedServiceLoader",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 35,
+      "branches": 102,
+      "conditions": 21,
+      "ABC": 109.864
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/TransactionWriteStore$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 6,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 9.220
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 1,
+      "branches": 8,
+      "conditions": 0,
+      "ABC": 8.062
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoLogParser",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 10,
+      "branches": 18,
+      "conditions": 4,
+      "ABC": 20.976
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC",
+      "depth": 2,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/AbstractResultMessage",
+      "depth": 1,
+      "overridedMethods": 3,
+      "fields": 4,
+      "assignments": 11,
+      "branches": 40,
+      "conditions": 13,
+      "ABC": 43.474
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/Resource",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/TransactionalTemplate",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 7,
+      "branches": 12,
+      "conditions": 0,
+      "ABC": 13.892
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 17,
+      "branches": 59,
+      "conditions": 10,
+      "ABC": 62.209
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/lock/LockManagerFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 4,
+      "assignments": 4,
+      "branches": 22,
+      "conditions": 3,
+      "ABC": 22.561
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy",
+      "depth": 2,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 117,
+      "conditions": 1,
+      "ABC": 117.021
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse",
+      "depth": 3,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 5,
+      "conditions": 2,
+      "ABC": 5.385
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse",
+      "depth": 3,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/IndexType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 6,
+      "assignments": 4,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 14.697
+    },
+    {
+      "className": "com/alibaba/fescar/config/ConfigChangeListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MergedMessage",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/RegisterRMRequest",
+      "depth": 2,
+      "overridedMethods": 3,
+      "fields": 2,
+      "assignments": 17,
+      "branches": 40,
+      "conditions": 13,
+      "ABC": 45.365
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 14,
+      "branches": 28,
+      "conditions": 5,
+      "ABC": 31.702
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RpcServer",
+      "depth": 2,
+      "overridedMethods": 10,
+      "fields": 4,
+      "assignments": 15,
+      "branches": 163,
+      "conditions": 26,
+      "ABC": 165.741
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 8,
+      "conditions": 1,
+      "ABC": 8.124
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse",
+      "depth": 4,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/DataSourceManager",
+      "depth": 0,
+      "overridedMethods": 8,
+      "fields": 2,
+      "assignments": 15,
+      "branches": 77,
+      "conditions": 5,
+      "ABC": 78.607
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse",
+      "depth": 4,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/config/Configuration",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/ThreadLocalContextCore$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 8,
+      "conditions": 1,
+      "ABC": 8.307
+    },
+    {
+      "className": "com/alibaba/fescar/common/util/NetUtil",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 28,
+      "branches": 77,
+      "conditions": 16,
+      "ABC": 83.481
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 4,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 6.403
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 1,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.162
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/SessionLifecycleListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/service/AddressWatcher",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/Server",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 5,
+      "branches": 19,
+      "conditions": 2,
+      "ABC": 19.748
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/BranchStatus",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 12,
+      "assignments": 4,
+      "branches": 23,
+      "conditions": 2,
+      "ABC": 23.431
+    },
+    {
+      "className": "com/alibaba/fescar/server/lock/DefaultLockManagerImpl",
+      "depth": 0,
+      "overridedMethods": 2,
+      "fields": 3,
+      "assignments": 46,
+      "branches": 80,
+      "conditions": 17,
+      "ABC": 93.835
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 3,
+      "assignments": 2,
+      "branches": 19,
+      "conditions": 0,
+      "ABC": 19.105
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/TCInboundHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.099
+    },
+    {
+      "className": "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/SessionLifecycle",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/TransportProtocolType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 0,
+      "branches": 6,
+      "conditions": 0,
+      "ABC": 6.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor",
+      "depth": 1,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 12,
+      "branches": 36,
+      "conditions": 6,
+      "ABC": 38.419
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 19,
+      "conditions": 3,
+      "ABC": 19.339
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/Field",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/AccountService",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse",
+      "depth": 3,
+      "overridedMethods": 3,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 0,
+      "ABC": 7.000
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/MethodDesc",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 12,
+      "branches": 41,
+      "conditions": 6,
+      "ABC": 43.139
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCoordinator",
+      "depth": 2,
+      "overridedMethods": 11,
+      "fields": 7,
+      "assignments": 28,
+      "branches": 220,
+      "conditions": 13,
+      "ABC": 222.155
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DefaultGlobalTransaction",
+      "depth": 0,
+      "overridedMethods": 7,
+      "fields": 7,
+      "assignments": 0,
+      "branches": 28,
+      "conditions": 7,
+      "ABC": 28.862
+    },
+    {
+      "className": "com/alibaba/fescar/test/DataSourceBasicTest$1",
+      "depth": 1,
+      "overridedMethods": 7,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse",
+      "depth": 4,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 3,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 5.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/GlobalSession",
+      "depth": 0,
+      "overridedMethods": 10,
+      "fields": 10,
+      "assignments": 37,
+      "branches": 99,
+      "conditions": 21,
+      "ABC": 107.754
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 3,
+      "conditions": 1,
+      "ABC": 3.742
+    },
+    {
+      "className": "com/alibaba/fescar/core/exception/TransactionExceptionCode",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 16,
+      "assignments": 4,
+      "branches": 27,
+      "conditions": 2,
+      "ABC": 27.368
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/StorageService",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/StatementProxy$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MergedWarpMessage",
+      "depth": 1,
+      "overridedMethods": 3,
+      "fields": 4,
+      "assignments": 18,
+      "branches": 47,
+      "conditions": 7,
+      "ABC": 50.813
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/StatementProxy$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 6,
+      "assignments": 0,
+      "branches": 19,
+      "conditions": 4,
+      "ABC": 19.416
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/RpcContext",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 10,
+      "assignments": 17,
+      "branches": 78,
+      "conditions": 17,
+      "ABC": 81.621
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 29,
+      "branches": 109,
+      "conditions": 21,
+      "ABC": 114.730
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 13,
+      "assignments": 2,
+      "branches": 29,
+      "conditions": 11,
+      "ABC": 31.081
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 12,
+      "conditions": 0,
+      "ABC": 12.042
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 14,
+      "conditions": 1,
+      "ABC": 14.071
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/BranchSession",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 12,
+      "assignments": 40,
+      "branches": 101,
+      "conditions": 22,
+      "ABC": 110.838
+    },
+    {
+      "className": "com/alibaba/fescar/common/util/BlobUtils",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 6,
+      "branches": 13,
+      "conditions": 3,
+      "ABC": 14.629
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest",
+      "depth": 3,
+      "overridedMethods": 2,
+      "fields": 6,
+      "assignments": 16,
+      "branches": 36,
+      "conditions": 14,
+      "ABC": 41.809
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/ResourceManagerOutbound",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/GlobalTransactionContext",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 5,
+      "branches": 14,
+      "conditions": 3,
+      "ABC": 15.166
+    },
+    {
+      "className": "com/alibaba/fescar/rm/AbstractRMHandlerAT",
+      "depth": 1,
+      "overridedMethods": 4,
+      "fields": 0,
+      "assignments": 3,
+      "branches": 11,
+      "conditions": 1,
+      "ABC": 11.446
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/TransactionStoreManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MergeMessage",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/GlobalTransaction",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/BusinessService",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/DefaultSessionManager",
+      "depth": 1,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 17,
+      "conditions": 0,
+      "ABC": 17.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor",
+      "depth": 1,
+      "overridedMethods": 3,
+      "fields": 0,
+      "assignments": 8,
+      "branches": 30,
+      "conditions": 4,
+      "ABC": 31.305
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/RegisterTMRequest",
+      "depth": 2,
+      "overridedMethods": 1,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 12,
+      "conditions": 0,
+      "ABC": 12.000
+    },
+    {
+      "className": "ServerTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 10,
+      "conditions": 0,
+      "ABC": 10.050
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/LockConflictException",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor",
+      "depth": 2,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 38,
+      "branches": 90,
+      "conditions": 22,
+      "ABC": 100.140
+    },
+    {
+      "className": "WriteStoreTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 19,
+      "branches": 99,
+      "conditions": 9,
+      "ABC": 101.208
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 2,
+      "ABC": 3.606
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse",
+      "depth": 4,
+      "overridedMethods": 1,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/lock/LockManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/FailureHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta",
+      "depth": 1,
+      "overridedMethods": 2,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.162
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 8,
+      "branches": 87,
+      "conditions": 18,
+      "ABC": 89.202
+    },
+    {
+      "className": "com/alibaba/fescar/tm/TMClient",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 1,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.162
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.162
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ServerMessageSender",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/Order",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 5,
+      "assignments": 0,
+      "branches": 16,
+      "conditions": 0,
+      "ABC": 16.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/ConnectionContext",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 2,
+      "branches": 24,
+      "conditions": 9,
+      "ABC": 25.710
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 11,
+      "branches": 17,
+      "conditions": 8,
+      "ABC": 21.772
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/ParametersHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl",
+      "depth": 0,
+      "overridedMethods": 1,
+      "fields": 3,
+      "assignments": 7,
+      "branches": 27,
+      "conditions": 0,
+      "ABC": 27.893
+    },
+    {
+      "className": "com/alibaba/fescar/tm/dubbo/OrderService",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/RemotingService",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest",
+      "depth": 3,
+      "overridedMethods": 4,
+      "fields": 5,
+      "assignments": 8,
+      "branches": 28,
+      "conditions": 8,
+      "ABC": 30.199
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/TransactionMessageHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer",
+      "depth": 1,
+      "overridedMethods": 3,
+      "fields": 7,
+      "assignments": 3,
+      "branches": 78,
+      "conditions": 6,
+      "ABC": 78.288
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 9,
+      "assignments": 0,
+      "branches": 10,
+      "conditions": 0,
+      "ABC": 10.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/GlobalStatus",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 16,
+      "assignments": 4,
+      "branches": 27,
+      "conditions": 2,
+      "ABC": 27.368
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/TransportServerType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 5.000
+    },
+    {
+      "className": "com/alibaba/fescar/config/ConfigurationFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/MessageFuture",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 6,
+      "assignments": 1,
+      "branches": 15,
+      "conditions": 5,
+      "ABC": 15.843
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCore$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 4,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 6.403
+    },
+    {
+      "className": "com/alibaba/fescar/core/context/ThreadLocalContextCore",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 8,
+      "conditions": 0,
+      "ABC": 8.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/RegisterCheckAuthHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "WriteStoreTest$1",
+      "depth": 0,
+      "overridedMethods": 16,
+      "fields": 0,
+      "assignments": 8,
+      "branches": 17,
+      "conditions": 1,
+      "ABC": 18.815
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 4,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 6.403
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode$1",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$3",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 12,
+      "assignments": 24,
+      "branches": 85,
+      "conditions": 19,
+      "ABC": 90.344
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$6",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$7",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest",
+      "depth": 3,
+      "overridedMethods": 4,
+      "fields": 3,
+      "assignments": 5,
+      "branches": 16,
+      "conditions": 3,
+      "ABC": 17.029
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$4",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 4,
+      "branches": 5,
+      "conditions": 0,
+      "ABC": 6.403
+    },
+    {
+      "className": "com/alibaba/fescar/server/AbstractTCInboundHandler$5",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/common/util/StringUtils",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 3,
+      "branches": 11,
+      "conditions": 5,
+      "ABC": 12.450
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 9,
+      "conditions": 2,
+      "ABC": 9.220
+    },
+    {
+      "className": "com/alibaba/fescar/rm/AbstractRMHandlerAT$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 3,
+      "assignments": 0,
+      "branches": 7,
+      "conditions": 1,
+      "ABC": 7.071
+    },
+    {
+      "className": "com/alibaba/fescar/server/store/FileTransactionStoreManager",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 28,
+      "assignments": 46,
+      "branches": 130,
+      "conditions": 22,
+      "ABC": 139.642
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 5,
+      "branches": 12,
+      "conditions": 3,
+      "ABC": 13.342
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/SessionHolder",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 8,
+      "assignments": 1,
+      "branches": 20,
+      "conditions": 6,
+      "ABC": 20.905
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/Lockable",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2",
+      "depth": 1,
+      "overridedMethods": 4,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/AbstractRMHandlerAT$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl",
+      "depth": 0,
+      "overridedMethods": 4,
+      "fields": 2,
+      "assignments": 3,
+      "branches": 21,
+      "conditions": 5,
+      "ABC": 21.794
+    },
+    {
+      "className": "com/alibaba/fescar/config/FileConfigurationTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 6,
+      "conditions": 0,
+      "ABC": 6.325
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/exception/AbstractExceptionHander",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 2,
+      "branches": 21,
+      "conditions": 0,
+      "ABC": 21.095
+    },
+    {
+      "className": "com/alibaba/fescar/common/Constants",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 4,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 6,
+      "branches": 11,
+      "conditions": 2,
+      "ABC": 12.689
+    },
+    {
+      "className": "com/alibaba/fescar/tm/DefaultTransactionManager$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/ResourceManagerInbound",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/TransactionManager",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/RMInboundHandler",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/UUIDGenerator",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 10,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 17.321
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 0,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ClientType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 4,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 14.697
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 1,
+      "branches": 8,
+      "conditions": 1,
+      "ABC": 8.124
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 47,
+      "branches": 213,
+      "conditions": 34,
+      "ABC": 220.758
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler",
+      "depth": 0,
+      "overridedMethods": 3,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 26,
+      "conditions": 0,
+      "ABC": 26.077
+    },
+    {
+      "className": "com/alibaba/fescar/dubbo/TransactionPropagationFilter",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 8,
+      "branches": 71,
+      "conditions": 12,
+      "ABC": 72.450
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/exec/Executor",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 2,
+      "branches": 3,
+      "conditions": 0,
+      "ABC": 3.606
+    },
+    {
+      "className": "com/alibaba/fescar/server/session/SessionCondition",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 2,
+      "assignments": 0,
+      "branches": 1,
+      "conditions": 0,
+      "ABC": 1.000
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/SQLType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 49,
+      "assignments": 4,
+      "branches": 57,
+      "conditions": 2,
+      "ABC": 57.175
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.123
+    },
+    {
+      "className": "com/alibaba/fescar/core/rpc/ClientMessageListener",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.123
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.123
+    },
+    {
+      "className": "com/alibaba/fescar/spring/annotation/GlobalTransactional",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 1,
+      "assignments": 1,
+      "branches": 4,
+      "conditions": 0,
+      "ABC": 4.123
+    },
+    {
+      "className": "com/alibaba/fescar/tm/api/TransactionalExecutor",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 0,
+      "conditions": 0,
+      "ABC": 0.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest",
+      "depth": 4,
+      "overridedMethods": 2,
+      "fields": 0,
+      "assignments": 0,
+      "branches": 2,
+      "conditions": 0,
+      "ABC": 2.000
+    },
+    {
+      "className": "com/alibaba/fescar/core/model/BranchType",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 4,
+      "branches": 14,
+      "conditions": 2,
+      "ABC": 14.697
+    },
+    {
+      "className": "com/alibaba/fescar/test/client/AppTest",
+      "depth": 0,
+      "overridedMethods": 0,
+      "fields": 3,
+      "assignments": 7,
+      "branches": 23,
+      "conditions": 2,
+      "ABC": 24.125
+    },
+    {
+      "className": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer",
+      "depth": 1,
+      "overridedMethods": 5,
+      "fields": 1,
+      "assignments": 10,
+      "branches": 21,
+      "conditions": 2,
+      "ABC": 23.345
+    }
+  ]
+}

@@ -1,0 +1,1326 @@
+Depth: max=4, mean=0.527
+Assignments=1655, branches=7437, conditions=1049
+   ABC=7690.799
+Mean overrided methods = 1.225
+Mean fields = 3.127
+
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient
+   Depth = 1, overrided methods = 5, fields = 15
+   Assignments=16, branches=114, conditions=21
+   ABC=117.017
+com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor
+   Depth = 1, overrided methods = 1, fields = 0
+   Assignments=10, branches=21, conditions=1
+   ABC=23.281
+com/alibaba/fescar/core/protocol/AbstractMessage
+   Depth = 0, overrided methods = 1, fields = 27
+   Assignments=16, branches=38, conditions=7
+   ABC=41.821
+com/alibaba/fescar/rm/datasource/sql/WhereRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/exec/DeleteExecutor
+   Depth = 2, overrided methods = 2, fields = 0
+   Assignments=23, branches=48, conditions=12
+   ABC=54.562
+com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/sql/SQLInsertRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/test/DataSourceBasicTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=4, branches=13, conditions=0
+   ABC=13.601
+com/alibaba/fescar/core/protocol/ResultCode
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=4, branches=14, conditions=2
+   ABC=14.697
+com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=15, conditions=0
+   ABC=15.000
+com/alibaba/fescar/rm/datasource/sql/SQLDeleteRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/sql/struct/TableRecords
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=10, branches=36, conditions=4
+   ABC=37.577
+com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse
+   Depth = 3, overrided methods = 3, fields = 1
+   Assignments=1, branches=10, conditions=1
+   ABC=10.100
+com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=0, branches=6, conditions=0
+   ABC=6.000
+com/alibaba/fescar/core/protocol/RegisterRMResponse
+   Depth = 3, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor
+   Depth = 1, overrided methods = 2, fields = 0
+   Assignments=9, branches=35, conditions=5
+   ABC=36.483
+com/alibaba/fescar/rm/datasource/sql/SQLSelectRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/context/ContextCoreLoader
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/common/thread/NamedThreadFactory
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=3, branches=18, conditions=2
+   ABC=18.358
+com/alibaba/fescar/rm/datasource/sql/struct/KeyType
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=5, conditions=0
+   ABC=5.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=10, conditions=1
+   ABC=10.050
+com/alibaba/fescar/config/ConfigFuture
+   Depth = 0, overrided methods = 0, fields = 9
+   Assignments=2, branches=29, conditions=6
+   ABC=29.682
+com/alibaba/fescar/common/exception/ShouldNeverHappenException
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/server/session/SessionManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/ServerMessageListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/exception/TransactionException
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=7, conditions=0
+   ABC=7.000
+com/alibaba/fescar/tm/api/APITest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=2, branches=5, conditions=0
+   ABC=5.385
+com/alibaba/fescar/core/rpc/netty/NettyPoolKey
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer
+   Depth = 0, overrided methods = 1, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/protocol/HeartbeatMessage
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=3, conditions=1
+   ABC=3.162
+com/alibaba/fescar/rm/datasource/sql/SQLRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl
+   Depth = 0, overrided methods = 4, fields = 9
+   Assignments=16, branches=96, conditions=14
+   ABC=98.326
+com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/rpc/ClientMessageSender
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/test/common/ApplicationKeeper
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=3, branches=12, conditions=0
+   ABC=12.369
+com/alibaba/fescar/test/client/AppTest$MyBusinessException
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/protocol/MessageCodec
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse
+   Depth = 2, overrided methods = 3, fields = 1
+   Assignments=1, branches=10, conditions=1
+   ABC=10.100
+com/alibaba/fescar/core/rpc/netty/TmRpcClient
+   Depth = 2, overrided methods = 12, fields = 16
+   Assignments=40, branches=219, conditions=37
+   ABC=225.677
+com/alibaba/fescar/core/rpc/netty/RpcServerHandler
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=1, branches=30, conditions=4
+   ABC=30.282
+com/alibaba/fescar/core/rpc/netty/NettyClientConfig
+   Depth = 1, overrided methods = 0, fields = 28
+   Assignments=0, branches=14, conditions=2
+   ABC=14.142
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting
+   Depth = 0, overrided methods = 0, fields = 15
+   Assignments=29, branches=212, conditions=25
+   ABC=215.430
+com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta
+   Depth = 0, overrided methods = 0, fields = 18
+   Assignments=0, branches=50, conditions=0
+   ABC=50.000
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer
+   Depth = 1, overrided methods = 7, fields = 1
+   Assignments=23, branches=66, conditions=9
+   ABC=70.470
+com/alibaba/fescar/config/FileConfiguration
+   Depth = 0, overrided methods = 21, fields = 6
+   Assignments=7, branches=49, conditions=0
+   ABC=49.497
+com/alibaba/fescar/test/client/AppTest$1
+   Depth = 0, overrided methods = 3, fields = 1
+   Assignments=0, branches=6, conditions=0
+   ABC=6.000
+com/alibaba/fescar/tm/api/GlobalTransactionRole
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=5, conditions=0
+   ABC=5.000
+com/alibaba/fescar/rm/datasource/StatementProxy
+   Depth = 1, overrided methods = 0, fields = 0
+   Assignments=0, branches=9, conditions=0
+   ABC=9.000
+com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl
+   Depth = 0, overrided methods = 1, fields = 2
+   Assignments=4, branches=19, conditions=0
+   ABC=19.416
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer
+   Depth = 1, overrided methods = 5, fields = 1
+   Assignments=18, branches=29, conditions=4
+   ABC=34.366
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/rpc/netty/RpcClientHandler
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=3, branches=26, conditions=0
+   ABC=26.173
+com/alibaba/fescar/server/coordinator/Core
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=8, conditions=1
+   ABC=8.124
+com/alibaba/fescar/server/store/SessionStorable
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/sql/struct/Null
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/model/ResourceManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=1, branches=5, conditions=1
+   ABC=5.196
+com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser
+   Depth = 0, overrided methods = 2, fields = 0
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=10, branches=41, conditions=0
+   ABC=42.202
+com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=2, branches=19, conditions=8
+   ABC=20.712
+com/alibaba/fescar/core/protocol/RpcMessage
+   Depth = 0, overrided methods = 0, fields = 6
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/session/DefaultSessionManager$1
+   Depth = 0, overrided methods = 4, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/rpc/RemotingServer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/ChannelEventListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/exec/LockRetryController
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=1, branches=7, conditions=1
+   ABC=7.141
+com/alibaba/fescar/rm/datasource/AsyncWorker
+   Depth = 0, overrided methods = 2, fields = 4
+   Assignments=19, branches=69, conditions=9
+   ABC=72.132
+com/alibaba/fescar/rm/datasource/AbstractConnectionProxy
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=9, branches=66, conditions=0
+   ABC=66.611
+com/alibaba/fescar/core/service/ServiceManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/exec/PlainExecutor
+   Depth = 0, overrided methods = 1, fields = 3
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/sql/struct/Row
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=3, branches=11, conditions=3
+   ABC=11.790
+com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse
+   Depth = 3, overrided methods = 3, fields = 3
+   Assignments=6, branches=19, conditions=6
+   ABC=20.809
+com/alibaba/fescar/server/coordinator/DefaultCore
+   Depth = 0, overrided methods = 10, fields = 3
+   Assignments=25, branches=236, conditions=30
+   ABC=239.209
+com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/common/exception/FrameworkException
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=17, conditions=2
+   ABC=17.117
+com/alibaba/fescar/core/rpc/netty/NettyServerConfig
+   Depth = 1, overrided methods = 0, fields = 19
+   Assignments=0, branches=10, conditions=3
+   ABC=10.440
+com/alibaba/fescar/config/ConfigFuture$ConfigOperation
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=0, branches=7, conditions=0
+   ABC=7.000
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=42, branches=164, conditions=0
+   ABC=169.293
+com/alibaba/fescar/rm/datasource/PreparedStatementProxy
+   Depth = 3, overrided methods = 1, fields = 0
+   Assignments=2, branches=13, conditions=1
+   ABC=13.191
+com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=20, branches=103, conditions=16
+   ABC=106.137
+com/alibaba/fescar/common/XID
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=2, branches=13, conditions=2
+   ABC=13.304
+com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor
+   Depth = 1, overrided methods = 1, fields = 0
+   Assignments=26, branches=59, conditions=18
+   ABC=66.940
+com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/common/exception/FrameworkErrorCode
+   Depth = 0, overrided methods = 0, fields = 21
+   Assignments=0, branches=21, conditions=0
+   ABC=21.000
+com/alibaba/fescar/rm/datasource/exec/StatementCallback
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/RmRpcClient
+   Depth = 2, overrided methods = 12, fields = 16
+   Assignments=61, branches=283, conditions=49
+   ABC=293.617
+com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=8, conditions=0
+   ABC=8.000
+com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse
+   Depth = 3, overrided methods = 2, fields = 1
+   Assignments=0, branches=7, conditions=0
+   ABC=7.000
+com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/exec/InsertExecutor
+   Depth = 2, overrided methods = 2, fields = 0
+   Assignments=32, branches=73, conditions=18
+   ABC=81.713
+com/alibaba/fescar/rm/datasource/sql/SQLParsingException
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=7, conditions=0
+   ABC=7.071
+com/alibaba/fescar/tm/api/DemoCode
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=12, branches=39, conditions=1
+   ABC=40.817
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=7, conditions=0
+   ABC=7.071
+com/alibaba/fescar/core/rpc/netty/RegisterMsgListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/context/RootContext
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=21, conditions=4
+   ABC=21.401
+com/alibaba/fescar/core/protocol/UncompatibleVersionException
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=5, branches=28, conditions=4
+   ABC=28.723
+com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=1, branches=10, conditions=2
+   ABC=10.247
+com/alibaba/fescar/common/loader/LoadLevel
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation
+   Depth = 0, overrided methods = 0, fields = 8
+   Assignments=7, branches=9, conditions=1
+   ABC=11.446
+com/alibaba/fescar/server/session/FileBasedSessionManager
+   Depth = 1, overrided methods = 0, fields = 0
+   Assignments=0, branches=6, conditions=0
+   ABC=6.000
+com/alibaba/fescar/core/protocol/AbstractIdentifyResponse
+   Depth = 2, overrided methods = 2, fields = 3
+   Assignments=4, branches=12, conditions=7
+   ABC=14.457
+com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse
+   Depth = 4, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl
+   Depth = 0, overrided methods = 1, fields = 2
+   Assignments=4, branches=19, conditions=0
+   ABC=19.416
+com/alibaba/fescar/test/common/ApplicationKeeper$1
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=2, branches=19, conditions=0
+   ABC=19.105
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1
+   Depth = 1, overrided methods = 1, fields = 1
+   Assignments=1, branches=15, conditions=0
+   ABC=15.033
+com/alibaba/fescar/server/AbstractTCInboundHandler
+   Depth = 1, overrided methods = 7, fields = 0
+   Assignments=7, branches=22, conditions=0
+   ABC=23.087
+com/alibaba/fescar/tm/DefaultTransactionManager
+   Depth = 0, overrided methods = 4, fields = 0
+   Assignments=12, branches=26, conditions=0
+   ABC=28.636
+com/alibaba/fescar/server/coordinator/CoreFactory
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/rpc/netty/RmMessageListener
+   Depth = 0, overrided methods = 1, fields = 2
+   Assignments=6, branches=27, conditions=4
+   ABC=27.946
+com/alibaba/fescar/rm/datasource/sql/SQLUpdateRecognizer
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest
+   Depth = 1, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM
+   Depth = 2, overrided methods = 0, fields = 2
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/transaction/BranchReportRequest
+   Depth = 3, overrided methods = 4, fields = 5
+   Assignments=8, branches=28, conditions=8
+   ABC=30.199
+com/alibaba/fescar/core/rpc/ChannelManager
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=73, branches=241, conditions=54
+   ABC=257.538
+com/alibaba/fescar/core/message/CodecTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=6, branches=12, conditions=0
+   ABC=13.416
+com/alibaba/fescar/core/context/ContextCore
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/AsyncWorker$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=9, conditions=0
+   ABC=9.055
+com/alibaba/fescar/rm/datasource/AbstractStatementProxy
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=39, conditions=1
+   ABC=39.013
+com/alibaba/fescar/core/rpc/netty/RpcEventLoopGroup
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/service/ConfigurationKeys
+   Depth = 0, overrided methods = 0, fields = 9
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/exception/AbstractExceptionHander$Callback
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/MergeResultMessage
+   Depth = 1, overrided methods = 3, fields = 3
+   Assignments=21, branches=34, conditions=7
+   ABC=40.571
+com/alibaba/fescar/core/rpc/netty/TmRpcClientTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer
+   Depth = 1, overrided methods = 5, fields = 1
+   Assignments=16, branches=53, conditions=6
+   ABC=55.687
+com/alibaba/fescar/rm/RMClientAT
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=2, branches=11, conditions=0
+   ABC=11.180
+com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=4, branches=5, conditions=0
+   ABC=6.403
+com/alibaba/fescar/rm/RMHandlerAT
+   Depth = 2, overrided methods = 2, fields = 2
+   Assignments=10, branches=45, conditions=0
+   ABC=46.098
+com/alibaba/fescar/server/session/AbstractSessionManager
+   Depth = 0, overrided methods = 16, fields = 4
+   Assignments=3, branches=95, conditions=9
+   ABC=95.473
+com/alibaba/fescar/rm/datasource/undo/UndoLogManager
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=28, branches=91, conditions=14
+   ABC=96.234
+com/alibaba/fescar/server/store/TransactionWriteStore
+   Depth = 0, overrided methods = 2, fields = 2
+   Assignments=12, branches=17, conditions=1
+   ABC=20.833
+com/alibaba/fescar/tm/api/TransactionalExecutor$Code
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=0, branches=7, conditions=0
+   ABC=7.000
+com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest
+   Depth = 3, overrided methods = 2, fields = 2
+   Assignments=5, branches=15, conditions=3
+   ABC=16.093
+com/alibaba/fescar/rm/datasource/ConnectionProxy
+   Depth = 1, overrided methods = 0, fields = 2
+   Assignments=20, branches=94, conditions=16
+   ABC=97.427
+com/alibaba/fescar/core/protocol/Version
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=8, conditions=0
+   ABC=8.000
+com/alibaba/fescar/core/protocol/AbstractIdentifyRequest
+   Depth = 1, overrided methods = 2, fields = 6
+   Assignments=15, branches=59, conditions=14
+   ABC=62.466
+com/alibaba/fescar/rm/datasource/DataSourceProxy
+   Depth = 1, overrided methods = 2, fields = 2
+   Assignments=2, branches=17, conditions=1
+   ABC=17.146
+com/alibaba/fescar/core/protocol/RegisterTMResponse
+   Depth = 3, overrided methods = 1, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/rpc/netty/MessageCodecHandler
+   Depth = 0, overrided methods = 0, fields = 9
+   Assignments=34, branches=132, conditions=32
+   ABC=140.014
+com/alibaba/fescar/common/exception/NotSupportYetException
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/server/store/TransactionWriteFuture
+   Depth = 0, overrided methods = 0, fields = 9
+   Assignments=1, branches=27, conditions=5
+   ABC=27.477
+com/alibaba/fescar/common/loader/EnhancedServiceLoader
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=35, branches=102, conditions=21
+   ABC=109.864
+com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/store/TransactionWriteStore$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=6, branches=7, conditions=0
+   ABC=9.220
+com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=1, branches=8, conditions=0
+   ABC=8.062
+com/alibaba/fescar/rm/datasource/undo/UndoLogParser
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=10, branches=18, conditions=4
+   ABC=20.976
+com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC
+   Depth = 2, overrided methods = 0, fields = 2
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/AbstractResultMessage
+   Depth = 1, overrided methods = 3, fields = 4
+   Assignments=11, branches=40, conditions=13
+   ABC=43.474
+com/alibaba/fescar/core/model/Resource
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/api/TransactionalTemplate
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=7, branches=12, conditions=0
+   ABC=13.892
+com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=17, branches=59, conditions=10
+   ABC=62.209
+com/alibaba/fescar/rm/datasource/undo/BranchUndoLog
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/server/lock/LockManagerFactory
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor
+   Depth = 0, overrided methods = 1, fields = 4
+   Assignments=4, branches=22, conditions=3
+   ABC=22.561
+com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy
+   Depth = 2, overrided methods = 0, fields = 1
+   Assignments=2, branches=117, conditions=1
+   ABC=117.021
+com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse
+   Depth = 3, overrided methods = 3, fields = 1
+   Assignments=0, branches=5, conditions=2
+   ABC=5.385
+com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/transaction/BranchReportResponse
+   Depth = 3, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/sql/struct/IndexType
+   Depth = 0, overrided methods = 0, fields = 6
+   Assignments=4, branches=14, conditions=2
+   ABC=14.697
+com/alibaba/fescar/config/ConfigChangeListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/MergedMessage
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/RegisterRMRequest
+   Depth = 2, overrided methods = 3, fields = 2
+   Assignments=17, branches=40, conditions=13
+   ABC=45.365
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=14, branches=28, conditions=5
+   ABC=31.702
+com/alibaba/fescar/core/rpc/netty/RpcServer
+   Depth = 2, overrided methods = 10, fields = 4
+   Assignments=15, branches=163, conditions=26
+   ABC=165.741
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=8, conditions=1
+   ABC=8.124
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse
+   Depth = 4, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/DataSourceManager
+   Depth = 0, overrided methods = 8, fields = 2
+   Assignments=15, branches=77, conditions=5
+   ABC=78.607
+com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse
+   Depth = 4, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/config/Configuration
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/context/ThreadLocalContextCore$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=2, branches=8, conditions=1
+   ABC=8.307
+com/alibaba/fescar/common/util/NetUtil
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=28, branches=77, conditions=16
+   ABC=83.481
+com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=4, branches=5, conditions=0
+   ABC=6.403
+com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=1, branches=3, conditions=0
+   ABC=3.162
+com/alibaba/fescar/server/session/SessionLifecycleListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/service/AddressWatcher
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/server/Server
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=5, branches=19, conditions=2
+   ABC=19.748
+com/alibaba/fescar/core/model/BranchStatus
+   Depth = 0, overrided methods = 0, fields = 12
+   Assignments=4, branches=23, conditions=2
+   ABC=23.431
+com/alibaba/fescar/server/lock/DefaultLockManagerImpl
+   Depth = 0, overrided methods = 2, fields = 3
+   Assignments=46, branches=80, conditions=17
+   ABC=93.835
+com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl
+   Depth = 0, overrided methods = 1, fields = 3
+   Assignments=2, branches=19, conditions=0
+   ABC=19.105
+com/alibaba/fescar/core/protocol/transaction/TCInboundHandler
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/TmRpcClient$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=5, conditions=0
+   ABC=5.099
+com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/server/session/SessionLifecycle
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/TransportProtocolType
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=0, branches=6, conditions=0
+   ABC=6.000
+com/alibaba/fescar/core/rpc/netty/RmRpcClient$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor
+   Depth = 1, overrided methods = 2, fields = 0
+   Assignments=12, branches=36, conditions=6
+   ABC=38.419
+com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=2, branches=19, conditions=3
+   ABC=19.339
+com/alibaba/fescar/rm/datasource/sql/struct/Field
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=5, conditions=0
+   ABC=5.000
+com/alibaba/fescar/tm/dubbo/AccountService
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse
+   Depth = 3, overrided methods = 3, fields = 3
+   Assignments=0, branches=7, conditions=0
+   ABC=7.000
+com/alibaba/fescar/spring/annotation/MethodDesc
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=12, branches=41, conditions=6
+   ABC=43.139
+com/alibaba/fescar/server/coordinator/DefaultCoordinator
+   Depth = 2, overrided methods = 11, fields = 7
+   Assignments=28, branches=220, conditions=13
+   ABC=222.155
+com/alibaba/fescar/tm/api/DefaultGlobalTransaction
+   Depth = 0, overrided methods = 7, fields = 7
+   Assignments=0, branches=28, conditions=7
+   ABC=28.862
+com/alibaba/fescar/test/DataSourceBasicTest$1
+   Depth = 1, overrided methods = 7, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse
+   Depth = 4, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=3, branches=4, conditions=0
+   ABC=5.000
+com/alibaba/fescar/server/session/GlobalSession
+   Depth = 0, overrided methods = 10, fields = 10
+   Assignments=37, branches=99, conditions=21
+   ABC=107.754
+com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=2, branches=3, conditions=1
+   ABC=3.742
+com/alibaba/fescar/core/exception/TransactionExceptionCode
+   Depth = 0, overrided methods = 0, fields = 16
+   Assignments=4, branches=27, conditions=2
+   ABC=27.368
+com/alibaba/fescar/tm/dubbo/StorageService
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/StatementProxy$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/protocol/MergedWarpMessage
+   Depth = 1, overrided methods = 3, fields = 4
+   Assignments=18, branches=47, conditions=7
+   ABC=50.813
+com/alibaba/fescar/rm/datasource/StatementProxy$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode
+   Depth = 0, overrided methods = 0, fields = 6
+   Assignments=0, branches=19, conditions=4
+   ABC=19.416
+com/alibaba/fescar/core/rpc/RpcContext
+   Depth = 0, overrided methods = 0, fields = 10
+   Assignments=17, branches=78, conditions=17
+   ABC=81.621
+com/alibaba/fescar/rm/datasource/sql/struct/TableMeta
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=29, branches=109, conditions=21
+   ABC=114.730
+com/alibaba/fescar/core/rpc/netty/NettyBaseConfig
+   Depth = 0, overrided methods = 0, fields = 13
+   Assignments=2, branches=29, conditions=11
+   ABC=31.081
+com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=12, conditions=0
+   ABC=12.042
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=14, conditions=1
+   ABC=14.071
+com/alibaba/fescar/server/session/BranchSession
+   Depth = 0, overrided methods = 4, fields = 12
+   Assignments=40, branches=101, conditions=22
+   ABC=110.838
+com/alibaba/fescar/common/util/BlobUtils
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=6, branches=13, conditions=3
+   ABC=14.629
+com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest
+   Depth = 3, overrided methods = 2, fields = 6
+   Assignments=16, branches=36, conditions=14
+   ABC=41.809
+com/alibaba/fescar/core/model/ResourceManagerOutbound
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/tm/api/GlobalTransactionContext
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=5, branches=14, conditions=3
+   ABC=15.166
+com/alibaba/fescar/rm/AbstractRMHandlerAT
+   Depth = 1, overrided methods = 4, fields = 0
+   Assignments=3, branches=11, conditions=1
+   ABC=11.446
+com/alibaba/fescar/server/store/TransactionStoreManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/MergeMessage
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/api/GlobalTransaction
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/dubbo/BusinessService
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/server/session/DefaultSessionManager
+   Depth = 1, overrided methods = 0, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl
+   Depth = 0, overrided methods = 3, fields = 1
+   Assignments=0, branches=17, conditions=0
+   ABC=17.000
+com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor
+   Depth = 1, overrided methods = 3, fields = 0
+   Assignments=8, branches=30, conditions=4
+   ABC=31.305
+com/alibaba/fescar/core/protocol/RegisterTMRequest
+   Depth = 2, overrided methods = 1, fields = 1
+   Assignments=0, branches=12, conditions=0
+   ABC=12.000
+ServerTest
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=10, conditions=0
+   ABC=10.050
+com/alibaba/fescar/rm/datasource/exec/LockConflictException
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/exec/UpdateExecutor
+   Depth = 2, overrided methods = 2, fields = 0
+   Assignments=38, branches=90, conditions=22
+   ABC=100.140
+WriteStoreTest
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=19, branches=99, conditions=9
+   ABC=101.208
+com/alibaba/fescar/rm/datasource/undo/SQLUndoLog
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=3, conditions=2
+   ABC=3.606
+com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse
+   Depth = 4, overrided methods = 1, fields = 0
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/server/lock/LockManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/api/FailureHandler
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta
+   Depth = 1, overrided methods = 2, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=3, conditions=0
+   ABC=3.162
+com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=8, branches=87, conditions=18
+   ABC=89.202
+com/alibaba/fescar/tm/TMClient
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=1, branches=3, conditions=0
+   ABC=3.162
+com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=3, conditions=0
+   ABC=3.162
+com/alibaba/fescar/core/rpc/ServerMessageSender
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/dubbo/Order
+   Depth = 0, overrided methods = 0, fields = 5
+   Assignments=0, branches=16, conditions=0
+   ABC=16.000
+com/alibaba/fescar/rm/datasource/ConnectionContext
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=2, branches=24, conditions=9
+   ABC=25.710
+com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=11, branches=17, conditions=8
+   ABC=21.772
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/rm/datasource/ParametersHolder
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl
+   Depth = 0, overrided methods = 1, fields = 3
+   Assignments=7, branches=27, conditions=0
+   ABC=27.893
+com/alibaba/fescar/tm/dubbo/OrderService
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/RemotingService
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest
+   Depth = 3, overrided methods = 4, fields = 5
+   Assignments=8, branches=28, conditions=8
+   ABC=30.199
+com/alibaba/fescar/core/rpc/TransactionMessageHandler
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer
+   Depth = 1, overrided methods = 3, fields = 7
+   Assignments=3, branches=78, conditions=6
+   ABC=78.288
+com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta
+   Depth = 0, overrided methods = 0, fields = 9
+   Assignments=0, branches=10, conditions=0
+   ABC=10.000
+com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/model/GlobalStatus
+   Depth = 0, overrided methods = 0, fields = 16
+   Assignments=4, branches=27, conditions=2
+   ABC=27.368
+com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/rpc/netty/TransportServerType
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=5, conditions=0
+   ABC=5.000
+com/alibaba/fescar/config/ConfigurationFactory
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/protocol/MessageFuture
+   Depth = 0, overrided methods = 0, fields = 6
+   Assignments=1, branches=15, conditions=5
+   ABC=15.843
+com/alibaba/fescar/server/coordinator/DefaultCore$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=4, branches=5, conditions=0
+   ABC=6.403
+com/alibaba/fescar/core/context/ThreadLocalContextCore
+   Depth = 0, overrided methods = 3, fields = 1
+   Assignments=0, branches=8, conditions=0
+   ABC=8.000
+com/alibaba/fescar/core/rpc/netty/RegisterCheckAuthHandler
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+WriteStoreTest$1
+   Depth = 0, overrided methods = 16, fields = 0
+   Assignments=8, branches=17, conditions=1
+   ABC=18.815
+com/alibaba/fescar/tm/api/DemoCode$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=4, branches=5, conditions=0
+   ABC=6.403
+com/alibaba/fescar/tm/api/DemoCode$1
+   Depth = 0, overrided methods = 3, fields = 1
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/server/AbstractTCInboundHandler$2
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/AbstractTCInboundHandler$3
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/spring/annotation/GlobalTransactionScanner
+   Depth = 0, overrided methods = 0, fields = 12
+   Assignments=24, branches=85, conditions=19
+   ABC=90.344
+com/alibaba/fescar/server/AbstractTCInboundHandler$1
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/AbstractTCInboundHandler$6
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/server/AbstractTCInboundHandler$7
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest
+   Depth = 3, overrided methods = 4, fields = 3
+   Assignments=5, branches=16, conditions=3
+   ABC=17.029
+com/alibaba/fescar/server/AbstractTCInboundHandler$4
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=4, branches=5, conditions=0
+   ABC=6.403
+com/alibaba/fescar/server/AbstractTCInboundHandler$5
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/common/util/StringUtils
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=3, branches=11, conditions=5
+   ABC=12.450
+com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=9, conditions=2
+   ABC=9.220
+com/alibaba/fescar/rm/AbstractRMHandlerAT$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1
+   Depth = 0, overrided methods = 3, fields = 3
+   Assignments=0, branches=7, conditions=1
+   ABC=7.071
+com/alibaba/fescar/server/store/FileTransactionStoreManager
+   Depth = 0, overrided methods = 4, fields = 28
+   Assignments=46, branches=130, conditions=22
+   ABC=139.642
+com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=5, branches=12, conditions=3
+   ABC=13.342
+com/alibaba/fescar/server/session/SessionHolder
+   Depth = 0, overrided methods = 0, fields = 8
+   Assignments=1, branches=20, conditions=6
+   ABC=20.905
+com/alibaba/fescar/server/session/Lockable
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2
+   Depth = 1, overrided methods = 4, fields = 0
+   Assignments=0, branches=4, conditions=0
+   ABC=4.000
+com/alibaba/fescar/rm/AbstractRMHandlerAT$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl
+   Depth = 0, overrided methods = 4, fields = 2
+   Assignments=3, branches=21, conditions=5
+   ABC=21.794
+com/alibaba/fescar/config/FileConfigurationTest
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=2, branches=6, conditions=0
+   ABC=6.325
+com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/core/exception/AbstractExceptionHander
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=2, branches=21, conditions=0
+   ABC=21.095
+com/alibaba/fescar/common/Constants
+   Depth = 0, overrided methods = 0, fields = 4
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/common/loader/EnhancedServiceLoader$1
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=6, branches=11, conditions=2
+   ABC=12.689
+com/alibaba/fescar/tm/DefaultTransactionManager$1
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/model/ResourceManagerInbound
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/model/TransactionManager
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/RMInboundHandler
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/server/UUIDGenerator
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=10, branches=14, conditions=2
+   ABC=17.321
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=0, branches=3, conditions=0
+   ABC=3.000
+com/alibaba/fescar/core/rpc/ClientType
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=4, branches=14, conditions=2
+   ABC=14.697
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=1, branches=8, conditions=1
+   ABC=8.124
+com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=47, branches=213, conditions=34
+   ABC=220.758
+com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler
+   Depth = 0, overrided methods = 3, fields = 1
+   Assignments=2, branches=26, conditions=0
+   ABC=26.077
+com/alibaba/fescar/dubbo/TransactionPropagationFilter
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=8, branches=71, conditions=12
+   ABC=72.450
+com/alibaba/fescar/rm/datasource/exec/Executor
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=2, branches=3, conditions=0
+   ABC=3.606
+com/alibaba/fescar/server/session/SessionCondition
+   Depth = 0, overrided methods = 0, fields = 2
+   Assignments=0, branches=1, conditions=0
+   ABC=1.000
+com/alibaba/fescar/rm/datasource/sql/SQLType
+   Depth = 0, overrided methods = 0, fields = 49
+   Assignments=4, branches=57, conditions=2
+   ABC=57.175
+com/alibaba/fescar/server/coordinator/DefaultCoordinator$1
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=4, conditions=0
+   ABC=4.123
+com/alibaba/fescar/core/rpc/ClientMessageListener
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/server/coordinator/DefaultCoordinator$3
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=4, conditions=0
+   ABC=4.123
+com/alibaba/fescar/server/coordinator/DefaultCoordinator$2
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=4, conditions=0
+   ABC=4.123
+com/alibaba/fescar/spring/annotation/GlobalTransactional
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/server/coordinator/DefaultCoordinator$4
+   Depth = 0, overrided methods = 0, fields = 1
+   Assignments=1, branches=4, conditions=0
+   ABC=4.123
+com/alibaba/fescar/tm/api/TransactionalExecutor
+   Depth = 0, overrided methods = 0, fields = 0
+   Assignments=0, branches=0, conditions=0
+   ABC=0.000
+com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest
+   Depth = 4, overrided methods = 2, fields = 0
+   Assignments=0, branches=2, conditions=0
+   ABC=2.000
+com/alibaba/fescar/core/model/BranchType
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=4, branches=14, conditions=2
+   ABC=14.697
+com/alibaba/fescar/test/client/AppTest
+   Depth = 0, overrided methods = 0, fields = 3
+   Assignments=7, branches=23, conditions=2
+   ABC=24.125
+com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer
+   Depth = 1, overrided methods = 5, fields = 1
+   Assignments=10, branches=21, conditions=2
+   ABC=23.345

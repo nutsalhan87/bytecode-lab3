@@ -49,6 +49,52 @@ public class Example {
                     Math.powExact(stat.conditions.sum(), 2)
                 ));
             }
+
+            public void printPlain() {
+                System.out.printf("Depth: max=%d, mean=%.3f\n", maxDepth, meanDepth);
+                System.out.printf("Assignments=%d, branches=%d, conditions=%d\n   ABC=%.3f\n", assignments, branches, conditions, ABC());
+                System.out.printf("Mean overrided methods = %.3f\n", meanOverrided);
+                System.out.printf("Mean fields = %.3f\n\n", meanFields);
+
+                for (var entry : classStats.entrySet()) {
+                    var stat = entry.getValue();
+                    System.out.printf("%s\n", entry.getKey());
+                    System.out.printf("   Depth = %d, overrided methods = %d, fields = %d\n", stat.depth, stat.overridedMethods, stat.fields);
+                    System.out.printf("   Assignments=%d, branches=%d, conditions=%d\n   ABC=%.3f\n", 
+                        stat.assignments.sum(), stat.branches.sum(), stat.conditions.sum(), ABCFor(entry.getKey()));
+                }
+            }
+
+            public void printJson() {
+                System.out.println("{");
+                System.out.printf("  \"maxDepth\": %d,\n", maxDepth);
+                System.out.printf("  \"meanDepth\": %.3f,\n", meanDepth);
+                System.out.printf("  \"assignments\": %d,\n", assignments);
+                System.out.printf("  \"branches\": %d,\n", branches);
+                System.out.printf("  \"conditions\": %d,\n", conditions);
+                System.out.printf("  \"ABC\": %.3f,\n", ABC());
+                System.out.printf("  \"meanOverridedMethods\": %.3f,\n", meanOverrided);
+                System.out.printf("  \"meanFields\": %.3f,\n", meanFields);
+
+                System.out.println("  \"classes\": [");
+                var entryIt = classStats.entrySet().iterator();
+                while (entryIt.hasNext()) {
+                    System.out.println("    {");
+                    var entry = entryIt.next();
+                    var stat = entry.getValue();
+                    System.out.printf("      \"className\": \"%s\",\n", entry.getKey());
+                    System.out.printf("      \"depth\": %s,\n", stat.depth);
+                    System.out.printf("      \"overridedMethods\": %s,\n", stat.overridedMethods);
+                    System.out.printf("      \"fields\": %s,\n", stat.fields);
+                    System.out.printf("      \"assignments\": %d,\n", stat.assignments.sum());
+                    System.out.printf("      \"branches\": %d,\n", stat.branches.sum());
+                    System.out.printf("      \"conditions\": %d,\n", stat.conditions.sum());
+                    System.out.printf("      \"ABC\": %.3f\n", ABCFor(entry.getKey()));
+                    System.out.printf("    }%s\n", entryIt.hasNext() ? "," : "");
+                }
+                System.out.println("  ]");
+                System.out.println("}");
+            }
         }
     
         public static class ClassStat {
@@ -282,5 +328,11 @@ public class Example {
         }
 
         var stats = collector.collectStats();
+        var isJson = args.length > 1 && args[1].equals("--json");
+        if (isJson) {
+            stats.printJson();
+        } else {
+            stats.printPlain();
+        }
     }
 }
